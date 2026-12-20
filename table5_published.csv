@@ -1,0 +1,16 @@
+Factor,Group,n,Mean (minutes/week),SD,SE
+Occupation level,0 (Lowest),10,70.50,27.68,8.75
+Occupation level,1,18,74.27,30.61,7.21
+Occupation level,2,73,70.64,31.40,3.68
+Occupation level,3,17,82.89,40.93,9.93
+Occupation level,4,69,72.04,34.72,4.18
+Occupation level,5 (Highest),16,80.54,35.64,8.91
+Education level,1 (Lowest),13,69.55,25.77,7.15
+Education level,2,38,75.46,31.02,5.03
+Education level,3,32,72.88,30.52,5.39
+Education level,4,93,72.18,37.09,3.85
+Education level,5 (Highest),27,75.96,31.04,5.97
+Gender dyad,Father_Daughter,51,73.82,42.85,6.00
+Gender dyad,Father_Son,47,74.86,28.62,4.17
+Gender dyad,Mother_Daughter,46,66.48,27.52,4.06
+Gender dyad,Mother_Son,59,76.71,31.69,4.13
