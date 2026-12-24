@@ -313,8 +313,8 @@ Two seeds of NumPy's legacy `RandomState` produce the reproduced columns; table 
 | **total** | | | **4,035** | | 20 of the sheet's 59 columns |
 
 The seed-500 stream is laid out in blocks of 203 draws, one block per column. Blocks 2-9 (draws
-406-2029) and 12-15 (draws 2436-3247) are not used by any reproduced column; the accelerometer
-columns that are not reproduced correlate with exactly these blocks (observation in "Not
+406-2029) and 12-15 (draws 2436-3247) are not used by any reproduced column; 17 of the 19
+accelerometer columns that are not reproduced correlate with these blocks (observation in "Not
 explained").
 
 ## Supporting observations (`python checks.py`)
@@ -369,9 +369,11 @@ file's values, so there is no overlay; the coefficients are rechecked in observa
   files under `screen/`, found no match (0 hits; output in `screen/out/`). The other seven are
   `Season`, `Total Support Behavior Score`, `Device Availability` (= `Number of Devices` + 1) and
   the four `ContactTime.*.Coding*` copies of the contact-time columns.
-- **Partial links to the seed-500 stream** (`python partial_matches.py`). Each of the 19
-  accelerometer columns that is not reproduced correlates with one or two of the skipped seed-500
-  blocks: for example `Parent.LPA.weekday` with block 2 (r = 0.947), `Parent.LPA.weekend` with
+- **Partial links to the seed-500 stream** (`python partial_matches.py`). 17 of the 19
+  accelerometer columns that are not reproduced correlate with one or two of the skipped seed-500
+  blocks. The other two, `Child.TPA.Total` and `Child.TPA.weekday`, correlate most with block 10
+  (`Child.LPA.Total`, r = 0.864 and 0.713) and at most 0.175 and 0.281 with any skipped block.
+  Examples of the 17: `Parent.LPA.weekday` with block 2 (r = 0.947), `Parent.LPA.weekend` with
   block 3 (r = 0.949), `Child.MVPA.weekend` with block 9 (r = 0.877) and `Child.sedentary.weekend`
   with block 15 (r = 0.825). The largest |r| of the same columns with blocks 20-39 is 0.228. No
   linear fit on those blocks and the support score reproduces any row, so a further step
